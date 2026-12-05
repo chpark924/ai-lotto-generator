@@ -45070,5 +45070,41 @@
       "manual": 8,
       "semiAuto": 1
     }
+  },
+  {
+    "drawNumber": 1253,
+    "drawDate": "2026-12-05",
+    "numbers": [
+      6,
+      12,
+      16,
+      20,
+      32,
+      41
+    ],
+    "bonusNumber": 18,
+    "firstPrizeWinnerCount": 16,
+    "firstPrizeAmount": 1681434985,
+    "totalSalesAmount": 115131506000,
+    "dataVersion": 2,
+    "rankWinnerCounts": [
+      16,
+      89,
+      3799,
+      167446,
+      2664568
+    ],
+    "rankPrizeAmounts": [
+      1681434985,
+      50380075,
+      1180265,
+      50000,
+      5000
+    ],
+    "firstPrizeWinTypes": {
+      "auto": 9,
+      "manual": 6,
+      "semiAuto": 1
+    }
   }
 ]
